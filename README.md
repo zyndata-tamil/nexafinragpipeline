@@ -29,7 +29,7 @@ This repository builds the **Nexafin AI Assistant** incrementally across 13 prod
 
 ---
 
-## 🔍 What's Live Right Now (Episode 1: Ingestion Layer)
+## 🔍 What's Live Right Now (Part 1: Ingestion Layer)
 
 The **5-Layer Ingestion Pipeline** (`src/ingest.py`) is live and tested:
 
@@ -59,7 +59,7 @@ pytest tests/
 ##  13-Stage Production Architecture
 
 ### How to Follow the Architecture
-* **Start with Episode 1 (Ingestion Layer):** Open `src/ingest.py` to see how Stage 1 (Multi-Document Ingestion) and Stage 12 (SHA-256 Delta Hashing) work together before any embeddings are generated.
+* **Start with Part 1 (Ingestion Layer):** Open `src/ingest.py` to see how Stage 1 (Multi-Document Ingestion) and Stage 12 (SHA-256 Delta Hashing) work together before any embeddings are generated.
 * **Follow the sequential build:** Each episode unlocks the next stage in the table below—moving from Ingestion (`src/ingest.py`) -> RBAC Vector Store (`src/vector_store.py`) -> Hybrid Retrieval & Reranking -> LangGraph Orchestration & Guardrails -> RAGAS Evaluation & FastAPI Deployment.
 * **Break & test edge cases:** Check `tests/` to see how unverified files, chunk overlap crashes, and RBAC metadata filters are verified automatically.
 
