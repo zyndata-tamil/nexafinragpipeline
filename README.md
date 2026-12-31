@@ -45,7 +45,7 @@ The **5-Layer Ingestion Pipeline** (`src/ingest.py`) is live and tested:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com
+git clone https://github.com/zyndata-tamil/nexafinragpipeline.git
 cd nexafinragpipeline
 
 # 2. Install dependencies
