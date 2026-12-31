@@ -65,5 +65,5 @@ pytest tests/
 
 ## 📺 Watch the Step-by-Step Walkthrough
 
-* **Tamil Series:** Follow the full Tamil engineering breakdown, architecture deep-dives, and production failure demos on YouTube: **[Zyndata Tamil](https://youtu.be/nLwhPcSpVNo)**
+* **Tamil Series:** Follow the full Tamil engineering breakdown, architecture deep-dives, and production failure demos on YouTube: **[ZynData Tamil](https://youtu.be/nLwhPcSpVNo)**
 * **English Series:** Follow the full English engineering breakdown, architecture deep-dives, and production failure demos on YouTube: **[Mintprep](https://youtu.be/BmmT8skn8Hs)**
